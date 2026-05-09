@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>免费在线工具 - 图片压缩 | PDF合并 | JSON格式化 | 二维码生成</title>
+  <meta name="description" content="免费在线工具集合：图片压缩、PDF合并、JSON格式化、二维码生成、Base64编解码、URL编解码、文本对比、颜色转换。无需安装，浏览器直接使用。">
+  <meta name="keywords" content="在线工具,图片压缩,PDF合并,JSON格式化,二维码生成,Base64,URL编码,文本对比,颜色转换">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://your-domain.com/">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="#home" class="logo">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+        <span>在线工具箱</span>
+      </a>
+      <nav class="nav">
+        <a href="#home">首页</a>
+        <a href="#tool-image-compress">图片压缩</a>
+        <a href="#tool-pdf-merge">PDF合并</a>
+        <a href="#tool-json-formatter">JSON格式化</a>
+        <a href="#tool-qrcode">二维码</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main container">
+
+    <!-- ==================== HOME PAGE ==================== -->
+    <section id="home" class="page">
+      <div class="hero">
+        <h1>免费在线工具<span class="dot">。</span></h1>
+        <p class="hero-sub">8 个实用工具，数据全在浏览器本地处理，安全、快速、免费</p>
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="搜索工具...">
+        </div>
+      </div>
+
+      <!-- 广告位 1 -->
+      <div class="ad-banner" data-ad="banner-top"></div>
+
+      <div class="tools-grid" id="toolsGrid">
+        <a href="#tool-image-compress" class="tool-card" data-keywords="图片 压缩 缩小 resize image compress">
+          <div class="tool-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+          <h3>图片压缩</h3>
+          <p>在线压缩 PNG/JPG/WebP，调整尺寸和质量</p>
+        </a>
+        <a href="#tool-pdf-merge" class="tool-card" data-keywords="PDF 合并 整合 merge pdf">
+          <div class="tool-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 18 15 15"/></svg></div>
+          <h3>PDF 合并</h3>
+          <p>将多个 PDF 文件合并为一个文档</p>
+        </a>
+        <a href="#tool-json-formatter" class="tool-card" data-keywords="JSON 格式化 校验 format validate">
+          <div class="tool-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></div>
+          <h3>JSON 格式化</h3>
+          <p>格式化、校验和美化 JSON 数据</p>
+        </a>
+        <a href="#tool-qrcode" class="tool-card" data-keywords="QR 二维码 生成 qrcode">
+          <div class="tool-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="15" y="15" width="1" height="1"/><rect x="18" y="15" width="1" height="1"/><rect x="15" y="18" width="1" height="1"/><rect x="18" y="18" width="1" height="1"/></svg></div>
+          <h3>二维码生成</h3>
+          <p>将文本或链接生成为二维码图片</p>
+        </a>
+        <a href="#tool-base64" class="tool-card" data-keywords="Base64 编码 解码 encode decode">
+          <div class="tool-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="4 7 12 3 20 7"/><polyline points="4 17 12 21 20 17"/><line x1="4" y1="7" x2="4" y2="17"/><line x1="20" y1="7" x2="20" y2="17"/><line x1="12" y1="3" x2="12" y2="21"/></svg></div>
+          <h3>Base64 编解码</h3>
+          <p>文本与 Base64 格式互相转换</p>
+        </a>
+        <a href="#tool-url-encode" class="tool-card" data-keywords="URL 编码 解码 encode decode">
+          <div class="tool-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="m12 2a10 10 0 0 1 0 20"/><path d="m2 12h20"/></svg></div>
+          <h3>URL 编解码</h3>
+          <p>URL 编码和解码特殊字符</p>
+        </a>
+        <a href="#tool-text-diff" class="tool-card" data-keywords="文本 对比 差异 diff text compare">
+          <div class="tool-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="8" height="8"/><rect x="14" y="3" width="8" height="8"/><rect x="2" y="13" width="8" height="8"/><rect x="14" y="13" width="8" height="8"/></svg></div>
+          <h3>文本对比</h3>
+          <p>对比两段文本的差异，高亮显示</p>
+        </a>
+        <a href="#tool-color-convert" class="tool-card" data-keywords="颜色 转换 HEX RGB HSL color convert">
+          <div class="tool-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 1 0 0 20"/><path d="M12 2a10 10 0 0 1 0 20"/><path d="M12 2v20"/></svg></div>
+          <h3>颜色转换</h3>
+          <p>HEX / RGB / HSL 颜色格式互转</p>
+        </a>
+      </div>
+
+      <!-- 广告位 2 -->
+      <div class="ad-banner" data-ad="banner-bottom"></div>
+    </section>
+
+    <!-- ==================== IMAGE COMPRESS ==================== -->
+    <section id="tool-image-compress" class="tool-page hidden">
+      <button class="btn-back" data-back>&larr; 返回首页</button>
+      <div class="tool-page-header">
+        <h2>图片压缩</h2>
+        <p>在线压缩 PNG、JPG、WebP 图片，所有处理在浏览器本地完成，不会上传到任何服务器</p>
+      </div>
+      <div class="tool-body">
+        <div class="compress-upload-area" id="imageDropZone">
+          <div class="upload-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+            <p>拖放图片到此处，或点击上传</p>
+            <span>支持 PNG / JPG / WebP</span>
+          </div>
+          <input type="file" id="imageFileInput" accept="image/png,image/jpeg,image/webp" hidden>
+        </div>
+        <div class="compress-workspace hidden" id="compressWorkspace">
+          <div class="compress-preview">
+            <div class="preview-box"><p>原图</p><img id="previewOriginal" alt="原图"><span id="originalSize"></span></div>
+            <div class="preview-box"><p>压缩后</p><img id="previewCompressed" alt="压缩后"><span id="compressedSize"></span></div>
+          </div>
+          <div class="compress-controls">
+            <div class="control-row">
+              <label>质量 <span id="qualityValue">80%</span></label>
+              <input type="range" id="qualitySlider" min="10" max="100" value="80">
+            </div>
+            <div class="control-row">
+              <label>最大宽度 (px)</label>
+              <input type="number" id="maxWidth" value="1920" min="100" max="8000">
+            </div>
+            <div class="control-row">
+              <label>格式</label>
+              <select id="outputFormat">
+                <option value="image/jpeg">JPEG</option>
+                <option value="image/png">PNG</option>
+                <option value="image/webp">WebP</option>
+              </select>
+            </div>
+            <button class="btn-primary" id="downloadCompressed">下载压缩图片</button>
+          </div>
+        </div>
+      </div>
+      <div class="ad-banner" data-ad="tool-bottom"></div>
+    </section>
+
+    <!-- ==================== PDF MERGE ==================== -->
+    <section id="tool-pdf-merge" class="tool-page hidden">
+      <button class="btn-back" data-back>&larr; 返回首页</button>
+      <div class="tool-page-header">
+        <h2>PDF 合并</h2>
+        <p>将多个 PDF 文件合并为一个 PDF，拖放可调整顺序，完全在浏览器本地完成</p>
+      </div>
+      <div class="tool-body">
+        <div class="pdf-upload-area" id="pdfDropZone">
+          <div class="upload-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            <p>选择 PDF 文件或拖放到此处</p>
+            <span>支持多个 PDF 文件</span>
+          </div>
+          <input type="file" id="pdfFileInput" accept=".pdf" multiple hidden>
+        </div>
+        <div class="pdf-file-list hidden" id="pdfFileList">
+          <h3>文件列表（拖放排序）</h3>
+          <ul id="pdfList"></ul>
+          <div class="pdf-actions">
+            <button class="btn-secondary" id="pdfClearAll">清空</button>
+            <button class="btn-primary" id="pdfMergeBtn">合并并下载</button>
+          </div>
+        </div>
+        <div class="loading hidden" id="pdfLoading">
+          <div class="spinner"></div>
+          <p>正在合并 PDF...</p>
+        </div>
+      </div>
+      <div class="ad-banner" data-ad="tool-bottom"></div>
+    </section>
+
+    <!-- ==================== JSON FORMATTER ==================== -->
+    <section id="tool-json-formatter" class="tool-page hidden">
+      <button class="btn-back" data-back>&larr; 返回首页</button>
+      <div class="tool-page-header">
+        <h2>JSON 格式化</h2>
+        <p>格式化、压缩和校验 JSON 数据，支持语法高亮显示</p>
+      </div>
+      <div class="tool-body">
+        <div class="json-toolbar">
+          <button class="btn-secondary btn-sm" id="jsonFormat">格式化</button>
+          <button class="btn-secondary btn-sm" id="jsonMinify">压缩</button>
+          <button class="btn-secondary btn-sm" id="jsonValidate">校验</button>
+          <button class="btn-secondary btn-sm" id="jsonCopy">复制结果</button>
+          <button class="btn-secondary btn-sm" id="jsonClear">清空</button>
+          <span class="json-indent-label">缩进:</span>
+          <select id="jsonIndent">
+            <option value="2">2 空格</option>
+            <option value="4" selected>4 空格</option>
+            <option value="0">Tab</option>
+          </select>
+        </div>
+        <div class="json-workspace">
+          <textarea id="jsonInput" placeholder='粘贴 JSON 数据，例如：{"name":"张三","age":25}'></textarea>
+          <div class="json-output-wrap">
+            <pre id="jsonOutput" class="json-output"></pre>
+          </div>
+        </div>
+        <div id="jsonError" class="error-msg hidden"></div>
+      </div>
+      <div class="ad-banner" data-ad="tool-bottom"></div>
+    </section>
+
+    <!-- ==================== QR CODE GENERATOR ==================== -->
+    <section id="tool-qrcode" class="tool-page hidden">
+      <button class="btn-back" data-back>&larr; 返回首页</button>
+      <div class="tool-page-header">
+        <h2>二维码生成器</h2>
+        <p>将文本、链接、电话号码等内容生成为二维码，免费下载 PNG 图片</p>
+      </div>
+      <div class="tool-body">
+        <div class="qrcode-form">
+          <label>输入内容</label>
+          <textarea id="qrText" placeholder="输入文本、链接或任何内容..." rows="3"></textarea>
+          <div class="qrcode-options">
+            <div class="control-row">
+              <label>尺寸 (px)</label>
+              <input type="number" id="qrSize" value="256" min="128" max="1024" step="32">
+            </div>
+            <div class="control-row">
+              <label>前景色</label>
+              <input type="color" id="qrFg" value="#000000">
+            </div>
+            <div class="control-row">
+              <label>背景色</label>
+              <input type="color" id="qrBg" value="#ffffff">
+            </div>
+          </div>
+        </div>
+        <div class="qrcode-result" id="qrResult">
+          <div class="qr-placeholder">输入内容后自动生成二维码</div>
+        </div>
+        <div class="qrcode-download hidden" id="qrDownloadWrap">
+          <button class="btn-primary" id="qrDownload">下载 PNG</button>
+        </div>
+      </div>
+      <div class="ad-banner" data-ad="tool-bottom"></div>
+    </section>
+
+    <!-- ==================== BASE64 ==================== -->
+    <section id="tool-base64" class="tool-page hidden">
+      <button class="btn-back" data-back>&larr; 返回首页</button>
+      <div class="tool-page-header">
+        <h2>Base64 编解码</h2>
+        <p>在线 Base64 编码和解码，支持中文等 Unicode 字符</p>
+      </div>
+      <div class="tool-body">
+        <div class="two-panel">
+          <div class="panel">
+            <div class="panel-header">
+              <h3>输入</h3>
+              <div class="panel-actions">
+                <button class="btn-secondary btn-sm" id="b64Encode">编码 →</button>
+              </div>
+            </div>
+            <textarea id="b64Input" placeholder="输入要编解码的文本..." rows="10"></textarea>
+          </div>
+          <div class="panel">
+            <div class="panel-header">
+              <h3>输出</h3>
+              <div class="panel-actions">
+                <button class="btn-secondary btn-sm" id="b64Decode">← 解码</button>
+                <button class="btn-secondary btn-sm" id="b64Copy">复制</button>
+              </div>
+            </div>
+            <textarea id="b64Output" placeholder="结果将显示在这里..." rows="10" readonly></textarea>
+          </div>
+        </div>
+        <div id="b64Error" class="error-msg hidden"></div>
+      </div>
+      <div class="ad-banner" data-ad="tool-bottom"></div>
+    </section>
+
+    <!-- ==================== URL ENCODE ==================== -->
+    <section id="tool-url-encode" class="tool-page hidden">
+      <button class="btn-back" data-back>&larr; 返回首页</button>
+      <div class="tool-page-header">
+        <h2>URL 编解码</h2>
+        <p>对 URL 中的特殊字符进行编码和解码</p>
+      </div>
+      <div class="tool-body">
+        <div class="two-panel">
+          <div class="panel">
+            <div class="panel-header">
+              <h3>输入</h3>
+              <div class="panel-actions">
+                <button class="btn-secondary btn-sm" id="urlEncode">编码 →</button>
+              </div>
+            </div>
+            <textarea id="urlInput" placeholder="输入文本或 URL..." rows="10"></textarea>
+          </div>
+          <div class="panel">
+            <div class="panel-header">
+              <h3>输出</h3>
+              <div class="panel-actions">
+                <button class="btn-secondary btn-sm" id="urlDecode">← 解码</button>
+                <button class="btn-secondary btn-sm" id="urlCopy">复制</button>
+              </div>
+            </div>
+            <textarea id="urlOutput" placeholder="结果将显示在这里..." rows="10" readonly></textarea>
+          </div>
+        </div>
+      </div>
+      <div class="ad-banner" data-ad="tool-bottom"></div>
+    </section>
+
+    <!-- ==================== TEXT DIFF ==================== -->
+    <section id="tool-text-diff" class="tool-page hidden">
+      <button class="btn-back" data-back>&larr; 返回首页</button>
+      <div class="tool-page-header">
+        <h2>文本对比</h2>
+        <p>对比两段文本，找出差异并高亮显示</p>
+      </div>
+      <div class="tool-body">
+        <div class="diff-workspace">
+          <div class="diff-panels">
+            <div class="diff-panel">
+              <div class="diff-panel-header">原始文本</div>
+              <textarea id="diffText1" placeholder="粘贴第一段文本..."></textarea>
+            </div>
+            <div class="diff-panel">
+              <div class="diff-panel-header">对比文本</div>
+              <textarea id="diffText2" placeholder="粘贴第二段文本..."></textarea>
+            </div>
+          </div>
+          <button class="btn-primary" id="diffCompare">开始对比</button>
+          <div class="diff-result hidden" id="diffResult">
+            <h3>对比结果</h3>
+            <div id="diffOutput"></div>
+          </div>
+        </div>
+      </div>
+      <div class="ad-banner" data-ad="tool-bottom"></div>
+    </section>
+
+    <!-- ==================== COLOR CONVERTER ==================== -->
+    <section id="tool-color-convert" class="tool-page hidden">
+      <button class="btn-back" data-back>&larr; 返回首页</button>
+      <div class="tool-page-header">
+        <h2>颜色转换</h2>
+        <p>在 HEX、RGB、HSL 颜色格式之间互相转换</p>
+      </div>
+      <div class="tool-body">
+        <div class="color-tool">
+          <div class="color-preview" id="colorPreview"></div>
+          <div class="color-inputs">
+            <div class="color-field">
+              <label>HEX</label>
+              <input type="text" id="colorHex" placeholder="#3B82F6" maxlength="7">
+            </div>
+            <div class="color-field">
+              <label>RGB</label>
+              <input type="text" id="colorRgb" placeholder="rgb(59, 130, 246)">
+            </div>
+            <div class="color-field">
+              <label>HSL</label>
+              <input type="text" id="colorHsl" placeholder="hsl(217, 91%, 60%)">
+            </div>
+          </div>
+          <div class="color-palette" id="colorPalette"></div>
+        </div>
+      </div>
+      <div class="ad-banner" data-ad="tool-bottom"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>所有工具均在浏览器本地运行，数据不会上传到任何服务器。</p>
+      <p class="footer-links">
+        <a href="#home">首页</a> &middot;
+        <a href="#tool-image-compress">图片压缩</a> &middot;
+        <a href="#tool-json-formatter">JSON格式化</a> &middot;
+        <a href="#tool-qrcode">二维码</a>
+      </p>
+      <p class="footer-copy">&copy; 2026 在线工具箱</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
